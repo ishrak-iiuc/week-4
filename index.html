@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced ShopCart v1</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+  <h1 class="text-3xl font-bold mb-4">Advanced ShopCart v1</h1>
+
+  <div class="flex justify-between items-center mb-4">
+    <div>
+      <h2 class="text-xl font-semibold mb-2">Products</h2>
+    </div>
+    <div>
+      <span>Cart Items:</span>
+      <span id="cartBadge" class="ml-2 bg-red-500 text-white px-2 py-1 rounded-full">0</span>
+    </div>
+  </div>
+
+  <div id="products" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+
+  <div class="mt-6">
+    <h2 class="text-xl font-semibold mb-2">Your Cart</h2>
+    <ul id="cart" class="space-y-2"></ul>
+    <h3 id="total" class="mt-4 font-bold">Total: $0.00</h3>
+
+    <div class="mt-4 flex gap-2">
+      <input type="text" id="promoCode" placeholder="Enter Promo Code" class="px-2 py-1 border rounded">
+      <button id="applyPromoBtn" class="px-3 py-1 bg-blue-500 text-white rounded hover:bg-blue-600">Apply</button>
+    </div>
+
+    <div class="mt-4 flex gap-2">
+      <button id="clearCartBtn" class="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600">Clear Cart</button>
+      <button id="checkoutBtn" class="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600">Checkout</button>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
